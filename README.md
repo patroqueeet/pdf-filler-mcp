@@ -2,6 +2,12 @@
 
 An MCP server that lets Claude fill any PDF form — scanned or AcroForm — through a browser-based drag-and-drop editor.
 
+**Editor** — drag, reposition and edit fields directly on the rendered PDF page:
+
+![Drag-and-drop editor showing W-9 form with pre-filled fields and navigation bar](docs/screenshot-editor.png)
+
+**Result** — the generated PDF with all fields overlaid:
+
 ![Filled W-9 form with name, address and SSN fields populated](docs/screenshot.png)
 
 ## How it works

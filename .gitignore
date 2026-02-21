@@ -9,3 +9,4 @@ build/
 *.png
 !tests/fixtures/*.pdf
 !docs/screenshot.png
+!docs/screenshot-editor.png
