@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pdf-filler-mcp"
+version = "1.0.0"
+description = "MCP server for filling any PDF form (scanned or AcroForm) via a browser-based drag-and-drop editor"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pypdf>=4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-timeout>=2.3",
+]
+
+[project.scripts]
+pdf-filler-mcp = "filler:main"
+
+[tool.pytest.ini_options]
+timeout = 30
+testpaths = ["tests"]
