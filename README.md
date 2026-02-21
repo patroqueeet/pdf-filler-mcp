@@ -45,7 +45,7 @@ The entire stack runs locally. No data leaves your machine.
 ### 1. Clone
 
 ```bash
-git clone https://github.com/jschaefer/pdf-filler-mcp.git ~/.claude/pdf-filler
+git clone https://github.com/patroqueeet/pdf-filler-mcp.git ~/.claude/pdf-filler
 ```
 
 ### 2. Register with Claude Code
@@ -57,7 +57,7 @@ Add to `~/.mcp.json`:
   "mcpServers": {
     "pdf-filler": {
       "command": "python3",
-      "args": ["/path/to/pdf-filler/filler.py", "serve"]
+      "args": ["~/.claude/pdf-filler/filler.py", "serve"]
     }
   }
 }
